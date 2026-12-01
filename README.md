@@ -1,2 +1,2 @@
 # Overwathdle
-Um jogo navegador de desafios intelectuais diarios sobre overwatch!
+Um jogo de navegador de desafios intelectuais diarios sobre overwatch!
